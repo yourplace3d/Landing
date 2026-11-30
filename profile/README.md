@@ -63,14 +63,20 @@ licence:    MIT
 </tr>
 </table>
 
+<p align="center"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/divider.svg" width="100%" alt=""></p>
+
 ## 🎉 Invitations
 
-Send friends an invitation they drive to themselves: enter the address, make the link, send it. Whoever opens it starts there in 3D and picks up pizza or drinks on the way.
-
-- 🎂 [**Make a birthday invitation →**](https://mindmacher.com/3da/?invite=birthday)
-- 🥳 [**Make a party invitation →**](https://mindmacher.com/3da/?invite=party)
-
-<p align="center"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/shot-invite.webp" width="720" alt="A party invitation: on the left the form with name, plan, what to bring and the address; on the right the card the guest sees"></p>
+<table>
+<tr>
+<td valign="top">
+<a href="https://mindmacher.com/3da/?invite=party"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/shot-invite.webp" width="100%" alt="A party invitation: the form with name, plan, what to bring and the address, and the card the guest sees"></a>
+<h3>Drive to the party</h3>
+<p>Send friends an invitation they drive to themselves: enter the address, make the link, send it. Whoever opens it starts there in 3D and picks up the pizza or the drinks on the way. For a birthday, the car radio plays Happy Birthday.</p>
+<p><a href="https://mindmacher.com/3da/?invite=birthday"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/btn-birthday.svg" height="40" alt="Make a birthday invitation"></a>&nbsp;<a href="https://mindmacher.com/3da/?invite=party"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/btn-party.svg" height="40" alt="Make a party invitation"></a></p>
+</td>
+</tr>
+</table>
 
 ## 🤝 Using it for work
 
