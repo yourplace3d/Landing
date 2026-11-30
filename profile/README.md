@@ -63,6 +63,15 @@ licence:    MIT
 </tr>
 </table>
 
+## 🎉 Invitations
+
+Send friends an invitation they drive to themselves: enter the address, make the link, send it. Whoever opens it starts there in 3D and picks up pizza or drinks on the way.
+
+- 🎂 [**Make a birthday invitation →**](https://mindmacher.com/3da/?invite=birthday)
+- 🥳 [**Make a party invitation →**](https://mindmacher.com/3da/?invite=party)
+
+<p align="center"><img src="https://raw.githubusercontent.com/yourplace3d/.github/main/profile/assets/shot-invite.webp" width="720" alt="A party invitation: on the left the form with name, plan, what to bring and the address; on the right the card the guest sees"></p>
+
 ## 🤝 Using it for work
 
 **May I use what I make?** Yes, privately and for work. Everything is built from open map data. Keep the credit wherever you show it: "Map data © OpenStreetMap contributors".
